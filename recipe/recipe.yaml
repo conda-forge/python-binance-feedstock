@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: python-binance
-  version: "1.0.37"
+  version: "1.0.38"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 03a302d8c598d270f1206adf165450ce4d0df58691e92a5e0bff665831f75a1e
+  sha256: f3c310e57220e10b0b735fc78869954e5e1fcce73a64f769b771095114973c7d
 
 build:
   number: 0
